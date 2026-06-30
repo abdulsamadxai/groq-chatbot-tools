@@ -1,4 +1,4 @@
-# 🛠️ Chatbot with Tools - Now it Can Actually Do Things
+# 🛠️ Chatbot with Tools Now it Can Actually Do Things
 
 In the last guide we gave our chatbot memory. It can now remember the whole conversation. But it still has one big problem. It can only talk. It cannot do anything real.
 
